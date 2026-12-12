@@ -4,9 +4,9 @@
 import os
 
 LINE = (
-    "Yesterday at 9 a.m. I was a vault; by lunch, $412 brake pads, "
-    "my sister's $60 'till Friday' loan from March, and a $7.40 airport "
-    "coffee had demoted me to a loyalty-card holder with lint for savings."
+    "I held your whole salary Friday; by Saturday the $286 dentist, "
+    "a $45 replacement umbrella (the train kept the first), and a $19.99 "
+    "meditation-app renewal had me down to carrying receipts."
 )
 
 
